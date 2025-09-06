@@ -1,0 +1,4 @@
+These ensemble practice models has a error :
+In regression models , the train test split is done after encoding , therefore fit transform is applied on whole
+dataset , which is leading to data leakage , due to which model is giving higher than usual accuracy on test data
+(because the model was encoded with test data too), Hence mind it.
